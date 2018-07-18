@@ -8,8 +8,8 @@ Tables connected to CHARACTER
 * RACE
 * BACKGROUND
 * FEATS
-* SPELLS (see Spellbook)
-* ITEM (see Inventory)
+* SPELLS ([see Spellbook](https://github.com/tsarvs/DataNDragons/wiki/Features#spellbook))
+* ITEM ([see Inventory](https://github.com/tsarvs/DataNDragons/wiki/Features#Inventory))
 * PROFICIENCY
 * CAMPAIGN_PLAYER_CHARACTER
 
