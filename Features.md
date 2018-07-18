@@ -9,7 +9,7 @@ Tables connected to CHARACTER
 * BACKGROUND
 * FEATS
 * SPELLS ([see Spellbook](https://github.com/tsarvs/DataNDragons/wiki/Features#spellbook))
-* ITEM ([see Inventory](https://github.com/tsarvs/DataNDragons/wiki/Features#Inventory))
+* ITEM ([see Inventory](https://github.com/tsarvs/DataNDragons/wiki/Features#inventory))
 * PROFICIENCY
 * CAMPAIGN_PLAYER_CHARACTER
 
