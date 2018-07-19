@@ -4,8 +4,8 @@ This table, dbo.CHARACTERS, is one of the most central-most tables in the design
 Tables connected to CHARACTER
 * SKILL
 * ABILITY
-* CLASS
-* RACE ([see Race Creator](https://github.com/tsarvs/DataNDragons/wiki/Features#racecreator))
+* CLASS ([see Class Creator](https://github.com/tsarvs/DataNDragons/wiki/Features#class-creator))
+* RACE ([see Race Creator](https://github.com/tsarvs/DataNDragons/wiki/Features#race-creator))
 * BACKGROUND
 * FEATS
 * SPELLS ([see Spellbook](https://github.com/tsarvs/DataNDragons/wiki/Features#spellbook))
