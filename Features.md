@@ -24,8 +24,16 @@ These set of tables allow the user to create overarching quest lines, and popula
 QUEST also has a corresponding QUESTS_BACKGROUND table that holds similar data, but on a more granular scale.
 
 ## Class Creator
+Each class is defined in the table CLASS. There, the table holds data on the ability and skill modifiers. The class logic within the database also allows for multiclassing. That means that each row in the table CHARACTER is able to have none, one, or multiple classes. The maapping between CHARACTER and CLASS can be found in the table CHARACTER_CLASSES.
+
+Editor's note: In the future I intend to add class proficiencies and feats to the logic as well. 
 
 ## Race Creator
+Similar to the structure of classes, the structure of the schema allows for users to define their own races in their campaign. Unlike a Character's class, however, one cannot have multiple races. With that being said the mapping between CHARACTER and RACE can be found directly in the CHARACTER table.
+
+Each race also has an ability score and a skill score that holds all of the racial modifiers.
+
+Editor's note: Now that I think of it, I should probably connect the proficiencies table to race as well. On top of that I should also add racial speed.
 
 ## Item Creator
 
