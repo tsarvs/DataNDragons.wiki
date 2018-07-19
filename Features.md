@@ -5,7 +5,7 @@ Tables connected to CHARACTER
 * SKILL
 * ABILITY
 * CLASS
-* RACE
+* RACE ([see Race Creator](https://github.com/tsarvs/DataNDragons/wiki/Features#racecreator))
 * BACKGROUND
 * FEATS
 * SPELLS ([see Spellbook](https://github.com/tsarvs/DataNDragons/wiki/Features#spellbook))
